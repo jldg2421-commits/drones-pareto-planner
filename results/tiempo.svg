@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="13" fill="#222">
+<text x="85" y="32" font-size="20" font-weight="bold">Tiempo medio (ms, escala logarítmica)</text>
+<path d="M 85 305.0 H 680" stroke="#d7dee5"/>
+<text x="77" y="309.0" text-anchor="end">1</text>
+<path d="M 85 245.0 H 680" stroke="#d7dee5"/>
+<text x="77" y="249.0" text-anchor="end">10</text>
+<path d="M 85 185.0 H 680" stroke="#d7dee5"/>
+<text x="77" y="189.0" text-anchor="end">100</text>
+<path d="M 85 125.0 H 680" stroke="#d7dee5"/>
+<text x="77" y="129.0" text-anchor="end">1e+03</text>
+<path d="M 85 65.0 H 680" stroke="#d7dee5"/>
+<text x="77" y="69.0" text-anchor="end">1e+04</text>
+<text x="85.0" y="328" text-anchor="middle">10</text>
+<text x="283.3333333333333" y="328" text-anchor="middle">15</text>
+<text x="481.66666666666663" y="328" text-anchor="middle">20</text>
+<text x="680.0" y="328" text-anchor="middle">25</text>
+<text x="383" y="349" text-anchor="middle">Número de destinos</text>
+<polyline points="85.0,117.7 283.3,156.7 481.7,176.0 680.0,171.9" fill="none" stroke="#2453a6" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="85.0" cy="117.72314244374473" r="5" fill="white" stroke="#2453a6" stroke-width="2"/>
+<circle cx="283.3333333333333" cy="156.72398337022557" r="5" fill="white" stroke="#2453a6" stroke-width="2"/>
+<circle cx="481.66666666666663" cy="175.99178379442006" r="5" fill="white" stroke="#2453a6" stroke-width="2"/>
+<circle cx="680.0" cy="171.9259284299611" r="5" fill="white" stroke="#2453a6" stroke-width="2"/>
+<text x="85" y="375" fill="#2453a6">BB_balanced</text>
+<polyline points="85.0,208.1 283.3,178.9 481.7,151.0 680.0,139.0" fill="none" stroke="#007f69" stroke-width="2"/>
+<circle cx="85.0" cy="208.0971875441324" r="5" fill="#007f69" stroke="#007f69" stroke-width="2"/>
+<circle cx="283.3333333333333" cy="178.93808233139464" r="5" fill="#007f69" stroke="#007f69" stroke-width="2"/>
+<circle cx="481.66666666666663" cy="151.0472021170025" r="5" fill="#007f69" stroke="#007f69" stroke-width="2"/>
+<circle cx="680.0" cy="138.9837416280165" r="5" fill="#007f69" stroke="#007f69" stroke-width="2"/>
+<text x="275" y="375" fill="#007f69">Geo_Visibility</text>
+<polyline points="85.0,245.6 283.3,239.0 481.7,226.8 680.0,223.4" fill="none" stroke="#a4480a" stroke-width="2"/>
+<circle cx="85.0" cy="245.57098427043252" r="5" fill="#a4480a" stroke="#a4480a" stroke-width="2"/>
+<circle cx="283.3333333333333" cy="238.9854616453717" r="5" fill="#a4480a" stroke="#a4480a" stroke-width="2"/>
+<circle cx="481.66666666666663" cy="226.75045523327384" r="5" fill="#a4480a" stroke="#a4480a" stroke-width="2"/>
+<circle cx="680.0" cy="223.38755522654904" r="5" fill="#a4480a" stroke="#a4480a" stroke-width="2"/>
+<text x="465" y="375" fill="#a4480a">Meta_SA_Pareto</text>
+</g></svg>
